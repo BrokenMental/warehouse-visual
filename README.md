@@ -4,9 +4,13 @@
 
 현재는 **1단계 공간 탐색 시제품**입니다. React 웹앱에서 2D 평면도의 두 샘플 랙을 선택하면 3D 구조와 보관 칸을 확인할 수 있습니다. 3D 상세는 초기 제품의 핵심이며, 2D를 완성한 뒤 전체를 3D로 교체하는 계획이 아닙니다.
 
-![평면도와 A-01 랙의 선택된 칸](docs/readme/preview.png)
+<p align="center">
+  <a href="docs/readme/floor-plan.png"><img src="docs/readme/floor-plan.png" width="250" alt="창고 평면도"></a>
+  <a href="docs/readme/preview.png"><img src="docs/readme/preview.png" width="250" alt="A-01 랙의 보관 칸"></a>
+  <a href="docs/readme/rack-b.png"><img src="docs/readme/rack-b.png" width="250" alt="B-01의 두 번째 행"></a>
+</p>
 
-평면도에서 A-01 랙을 선택하고 2열 1행 4단을 누른 모습입니다. 오른쪽 3D 랙에서 선택한 칸이 강조됩니다.
+평면도에서 랙을 고르고 3D로 칸을 확인합니다. B-01처럼 여러 행이 있는 랙은 행별로 볼 수 있습니다.
 
 ## 실행과 검증
 
