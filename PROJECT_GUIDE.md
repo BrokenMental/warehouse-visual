@@ -1,4 +1,4 @@
-# Warehouse Visual Codex 지침
+# warehouse-visual 프로젝트 가이드
 
 루트 `AGENTS.md`를 읽고 아래 지침으로 작업한다.
 
