@@ -1,5 +1,7 @@
 # warehouse-visual 프로젝트 가이드
 
+제품 범위와 화면 흐름은 [제품 설계서](docs/PROJECT_DESIGN.md)를 따른다. 편집·검색·재고 등 후속 설계를 현재 구현과 구분하고, 이번 작업의 범위는 [TODO](todo.md)에서 확인한다.
+
 루트 `AGENTS.md`를 읽고 아래 지침으로 작업한다.
 
 ## 작업 방식

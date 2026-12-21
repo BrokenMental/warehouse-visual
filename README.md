@@ -27,7 +27,7 @@ npm run dev
 
 ## 문서 안내
 
-- [상세 제품·화면 설계](docs/DESIGN.md): 기능 범위, 랙 구성, 편집·검색·조회 흐름
+- [상세 제품·화면 설계](docs/PROJECT_DESIGN.md): 기능 범위, 랙 구성, 편집·검색·조회 흐름
 - [기술·데이터 설계](TECHNICAL_GUIDE.md): 좌표, 모델, 저장, 데이터 무결성
 - [단계별 구현 계획](docs/ROADMAP.md): 작은 단위의 구현 순서와 완료 기준
 - [프로젝트 작업 규칙](AGENTS.md), [프로젝트 작업 지침](PROJECT_GUIDE.md)
