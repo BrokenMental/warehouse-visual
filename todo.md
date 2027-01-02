@@ -19,6 +19,8 @@
 
 ## 다음 작업
 
+- [ ] **사전 검토 · 창고 배치와 통로 검증** — 배치 편집에서는 [dnd kit](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#화면-디자인과-입력-반응-참고-자료)의 취소·키보드 이동을 기존 조작과 비교한다. 회전한 선반이 통로를 막으면 [ngraph.path](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/maps.md#경로-탐색과-회전-안내) 방식으로 입구에서 출고 지점까지 우회 가능 여부를 확인하고 되돌린 뒤 치수와 통로가 함께 복구되는지 본다. 실내 도면 축척을 사용한다. [검토 기록](todo_logs/todo_log_2027-01-02.md#개발-도구-사전-검토-항목-추가)
+
 - 다음 단계: 배치 편집(이동·회전·치수 입력·충돌 검사·되돌리기).
 - 제품명과 공동 사용 도입 시점은 미확정. 제품 전체 세부 정책은 초기 설계안.
 
